@@ -2,4 +2,6 @@ export function greet(name) {
   return `Hello, ${name}!`;
 }
 
-console.log(greet("World"));
+export function farewell(name) {
+  return `Goodbye, ${name}!`;
+}
