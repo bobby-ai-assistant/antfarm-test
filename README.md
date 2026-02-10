@@ -6,19 +6,39 @@ A simple Node.js project for testing antfarm workflows.
 
 ### `greet(name)`
 
-Returns a greeting string: `"Hello, <name>!"`
+Returns a greeting string.
+
+- **Parameter:** `name` (string) — the name to greet
+- **Returns:** `"Hello, <name>!"`
+
+```js
+import { greet } from './index.js';
+
+greet('World'); // => "Hello, World!"
+greet('Alice'); // => "Hello, Alice!"
+```
 
 ### `farewell(name)`
 
-Returns a farewell string: `"Goodbye, <name>!"`
+Returns a farewell string.
 
-## Usage
+- **Parameter:** `name` (string) — the name to bid farewell
+- **Returns:** `"Goodbye, <name>!"`
+
+```js
+import { farewell } from './index.js';
+
+farewell('World'); // => "Goodbye, World!"
+farewell('Alice'); // => "Goodbye, Alice!"
+```
+
+## Quick Start
 
 ```js
 import { greet, farewell } from './index.js';
 
-greet('World');    // "Hello, World!"
-farewell('World'); // "Goodbye, World!"
+console.log(greet('World'));    // "Hello, World!"
+console.log(farewell('World')); // "Goodbye, World!"
 ```
 
 ## Testing
